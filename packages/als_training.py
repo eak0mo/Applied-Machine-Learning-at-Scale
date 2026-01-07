@@ -10,12 +10,9 @@ This module provides highly optimized ALS training with:
 
 import numpy as np
 from numba import njit, prange
+from .data_loader import plot_dir, model_dir
 
-import data_loader
  
-plot_dir = data_loader.plot_dir
-model_dir = data_loader.model_dir
-
 # without features
 @njit(fastmath=True)
 def predict_rating(user_idx, movie_idx, user_bias, movie_bias, U, M):

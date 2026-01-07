@@ -1,5 +1,5 @@
 
-from als_training import train_als
+from .als_training import train_als
 
 
 # tuning functions

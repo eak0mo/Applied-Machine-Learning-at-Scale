@@ -6,6 +6,10 @@ import os
 import csv
 import numpy as np
 
+
+plot_dir = "/content/drive/MyDrive/Colab Notebooks/aai/plots/"
+model_dir = "/content/drive/MyDrive/Colab Notebooks/aai/models/"
+
 #setting current location in google colab
 def set_dataset_folder(dataset_type):
     """

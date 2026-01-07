@@ -155,8 +155,8 @@ def train_new_user_vector_with_features(rating_indices, rating_values, M, m_bias
 def get_new_user_recs_with_features(new_ratings, data_dict, U_global, M_global,
                                     m_bias_global, feature_matrix, F, titles,
                                     genres, banned_ids, top_n=10, min_reviews=50,
-                                    bias_scale=0.05, lambda_reg=0.5, gamma=0.2,
-                                    tau=15):
+                                    bias_scale=0.05, lambda_reg=1, gamma=1,
+                                    tau=21):
     """
     Wrapper to train the new user with features and generate Top/Bottom/Banned lists.
 
@@ -174,9 +174,9 @@ def get_new_user_recs_with_features(new_ratings, data_dict, U_global, M_global,
         top_n: Number of top recommendations (default: 10)
         min_reviews: Minimum reviews threshold (default: 50)
         bias_scale: Scaling factor for movie bias (default: 0.05)
-        lambda_reg: Precision parameter (default: 0.5)
-        gamma: Bias regularization (default: 0.2)
-        tau: Vector regularization (default: 15)
+        lambda_reg: Precision parameter 
+        gamma: Bias regularization
+        tau: Vector regularization 
 
     Returns:
         top_recs: Top N recommendations

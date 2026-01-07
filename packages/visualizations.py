@@ -1,9 +1,9 @@
 
 import numpy as np
 import matplotlib.pyplot as plt
-import data_loader
+from .data_loader import plot_dir
 
-plot_dir = data_loader.plot_dir
+# plot_dir = data_loader.plot_dir
 
 
 def plot_metrics_features(history, filename='als_features_metrics.pdf'):
@@ -356,7 +356,7 @@ def plot_comprehensive_tuning(k_results, gamma_results, tau_results,
         ['k_curves', 'gamma_curves', 'tau_curves']
     ]
 
-    fig, axd = plt.subplot_mosaic(layout, figsize=(18, 10), constrained_layout=True)
+    fig, axd = plt.subplot_mosaic(layout, figsize=(18, 10))
 
     labels = {
         'k': 'Latent Factors (k)',
